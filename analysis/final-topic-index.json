@@ -1,0 +1,3661 @@
+{
+  "source": "https://github.com/Cal-CS-61A-Staff/resources/blob/main/_exams/exam_problems_final.json",
+  "exams": [
+    {
+      "term": "su26-final",
+      "problems": [
+        {
+          "number": "1",
+          "topics": [
+            "INHERITANCE",
+            "MUTABLE_TREES",
+            "OBJECTS",
+            "REPRESENTATION"
+          ]
+        },
+        {
+          "number": "2",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "LAMBDAS",
+            "LISTS",
+            "MUTABILITY"
+          ]
+        },
+        {
+          "number": "3",
+          "topics": [
+            "OBJECTS"
+          ]
+        },
+        {
+          "number": "4",
+          "topics": [
+            "MUTABLE_TREES",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "5",
+          "topics": [
+            "LINKED_LISTS"
+          ]
+        },
+        {
+          "number": "6",
+          "topics": [
+            "EFFICIENCY",
+            "LISTS"
+          ]
+        },
+        {
+          "number": "7",
+          "topics": [
+            "MACROS"
+          ]
+        },
+        {
+          "number": "7",
+          "topics": [
+            "SCHEME",
+            "SCHEME_LISTS"
+          ]
+        },
+        {
+          "number": "7",
+          "topics": [
+            "SQL"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "sp26-final",
+      "problems": [
+        {
+          "number": "1a",
+          "topics": [
+            "EFFICIENCY"
+          ]
+        },
+        {
+          "number": "1b",
+          "topics": [
+            "INHERITANCE",
+            "OBJECTS",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "1c",
+          "topics": [
+            "GENERATORS",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "1d",
+          "topics": [
+            "OBJECTS",
+            "REPRESENTATION"
+          ]
+        },
+        {
+          "number": "2a,b,c,d,e,f",
+          "topics": [
+            "SCHEME"
+          ]
+        },
+        {
+          "number": "2g",
+          "topics": [
+            "MACROS"
+          ]
+        },
+        {
+          "number": "3",
+          "topics": [
+            "SQL"
+          ]
+        },
+        {
+          "number": "4",
+          "topics": [
+            "TREES",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "5",
+          "topics": [
+            "LAMBDAS",
+            "SCHEME"
+          ]
+        },
+        {
+          "number": "6",
+          "topics": [
+            "HIGHER_ORDER_FUNCTIONS"
+          ]
+        },
+        {
+          "number": "7",
+          "topics": [
+            "UNTAGGED"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "fa25-final",
+      "problems": [
+        {
+          "number": "1",
+          "topics": [
+            "CONTROL",
+            "LAMBDAS",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "2",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "LISTS"
+          ]
+        },
+        {
+          "number": "3",
+          "topics": [
+            "CONTROL",
+            "ITERATORS",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "4",
+          "topics": [
+            "SEQUENCES",
+            "TREES",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "5",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "6",
+          "topics": [
+            "LINKED_LISTS",
+            "SCHEME",
+            "SCHEME_LISTS"
+          ]
+        },
+        {
+          "number": "7",
+          "topics": [
+            "OBJECTS",
+            "REPRESENTATION"
+          ]
+        },
+        {
+          "number": "8",
+          "topics": [
+            "SQL"
+          ]
+        },
+        {
+          "number": "9a",
+          "topics": [
+            "SCHEME",
+            "SCHEME_LISTS"
+          ]
+        },
+        {
+          "number": "9b",
+          "topics": [
+            "LAMBDAS",
+            "TREE_RECURSION"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "su25-final",
+      "problems": [
+        {
+          "number": "1",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "2",
+          "topics": [
+            "GENERATORS",
+            "ITERATORS",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "3",
+          "topics": [
+            "EFFICIENCY",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "4",
+          "topics": [
+            "MUTABLE_TREES",
+            "RECURSION",
+            "TREES"
+          ]
+        },
+        {
+          "number": "5a",
+          "topics": [
+            "LINKED_LISTS",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "5b",
+          "topics": [
+            "LINKED_LISTS"
+          ]
+        },
+        {
+          "number": "5c",
+          "topics": [
+            "LINKED_LISTS"
+          ]
+        },
+        {
+          "number": "5d",
+          "topics": [
+            "LINKED_LISTS"
+          ]
+        },
+        {
+          "number": "6",
+          "topics": [
+            "SQL"
+          ]
+        },
+        {
+          "number": "7",
+          "topics": [
+            "INTERPRETERS",
+            "RECURSION",
+            "SCHEME",
+            "SCHEME_LISTS",
+            "TAIL_RECURSION"
+          ]
+        },
+        {
+          "number": "8",
+          "topics": [
+            "INHERITANCE",
+            "OBJECTS",
+            "REPRESENTATION",
+            "SEQUENCES"
+          ]
+        },
+        {
+          "number": "9",
+          "topics": [
+            "TREES",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "10",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "LAMBDAS",
+            "MUTABILITY"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "sp25-final",
+      "problems": [
+        {
+          "number": "1",
+          "topics": [
+            "GENERATORS",
+            "LAMBDAS",
+            "LISTS",
+            "RECURSION",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "2a",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "LAMBDAS",
+            "LISTS",
+            "MUTABILITY"
+          ]
+        },
+        {
+          "number": "2b",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "LAMBDAS",
+            "LISTS",
+            "MUTABILITY"
+          ]
+        },
+        {
+          "number": "2c",
+          "topics": [
+            "EFFICIENCY",
+            "LISTS",
+            "RECURSION"
+          ]
+        },
+        {
+          "number": "2d",
+          "topics": [
+            "EFFICIENCY",
+            "LISTS",
+            "RECURSION"
+          ]
+        },
+        {
+          "number": "3",
+          "topics": [
+            "LISTS"
+          ]
+        },
+        {
+          "number": "4a",
+          "topics": [
+            "LISTS",
+            "TREES",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "4b",
+          "topics": [
+            "LISTS",
+            "TREES",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "5",
+          "topics": [
+            "INHERITANCE",
+            "OBJECTS",
+            "SEQUENCES"
+          ]
+        },
+        {
+          "number": "6a",
+          "topics": [
+            "CONTROL",
+            "LISTS"
+          ]
+        },
+        {
+          "number": "6b.i",
+          "topics": [
+            "LINKED_LISTS",
+            "RECURSION"
+          ]
+        },
+        {
+          "number": "6b.ii",
+          "topics": [
+            "ITERATORS",
+            "LINKED_LISTS",
+            "RECURSION"
+          ]
+        },
+        {
+          "number": "6c",
+          "topics": [
+            "CONTROL",
+            "GENERATORS",
+            "LINKED_LISTS",
+            "RECURSION"
+          ]
+        },
+        {
+          "number": "7a",
+          "topics": [
+            "RECURSION",
+            "SCHEME",
+            "SCHEME_LISTS"
+          ]
+        },
+        {
+          "number": "7b",
+          "topics": [
+            "MACROS",
+            "PROGRAMS_AS_DATA",
+            "SCHEME",
+            "SCHEME_LISTS"
+          ]
+        },
+        {
+          "number": "8",
+          "topics": [
+            "SQL"
+          ]
+        },
+        {
+          "number": "9a",
+          "topics": [
+            "LISTS",
+            "SEQUENCES"
+          ]
+        },
+        {
+          "number": "9b",
+          "topics": [
+            "GENERATORS",
+            "LAMBDAS",
+            "TREE_RECURSION"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "fa24-final",
+      "problems": [
+        {
+          "number": "1",
+          "topics": [
+            "GENERATORS",
+            "LAMBDAS",
+            "LISTS",
+            "RECURSION",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "2",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "HIGHER_ORDER_FUNCTIONS",
+            "LAMBDAS",
+            "LISTS",
+            "MUTABILITY"
+          ]
+        },
+        {
+          "number": "3",
+          "topics": [
+            "CONTROL",
+            "LISTS"
+          ]
+        },
+        {
+          "number": "4a",
+          "topics": [
+            "OBJECTS",
+            "RECURSION"
+          ]
+        },
+        {
+          "number": "4b",
+          "topics": [
+            "LISTS",
+            "OBJECTS",
+            "REPRESENTATION"
+          ]
+        },
+        {
+          "number": "5a",
+          "topics": [
+            "LISTS"
+          ]
+        },
+        {
+          "number": "5b",
+          "topics": [
+            "LISTS",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "5c",
+          "topics": [
+            "LINKED_LISTS",
+            "MUTABILITY",
+            "RECURSION"
+          ]
+        },
+        {
+          "number": "6a",
+          "topics": [
+            "CONTROL",
+            "LISTS",
+            "TREES",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "6b",
+          "topics": [
+            "CONTROL",
+            "TREES",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "7a",
+          "topics": [
+            "HIGHER_ORDER_FUNCTIONS",
+            "RECURSION",
+            "SCHEME",
+            "SCHEME_LISTS"
+          ]
+        },
+        {
+          "number": "7b",
+          "topics": [
+            "EFFICIENCY",
+            "RECURSION",
+            "SCHEME",
+            "SCHEME_LISTS"
+          ]
+        },
+        {
+          "number": "7c",
+          "topics": [
+            "LAMBDAS",
+            "PROGRAMS_AS_DATA",
+            "SCHEME",
+            "SCHEME_LISTS"
+          ]
+        },
+        {
+          "number": "8",
+          "topics": [
+            "SQL"
+          ]
+        },
+        {
+          "number": "9a",
+          "topics": [
+            "LAMBDAS",
+            "MACROS",
+            "SCHEME"
+          ]
+        },
+        {
+          "number": "9b",
+          "topics": [
+            "GENERATORS",
+            "LISTS",
+            "TREE_RECURSION"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "su24-final",
+      "problems": [
+        {
+          "number": "1a",
+          "topics": [
+            "ITERATORS",
+            "LISTS",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "1b",
+          "topics": [
+            "ITERATORS",
+            "LISTS",
+            "MUTABILITY",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "1c",
+          "topics": [
+            "GENERATORS",
+            "ITERATORS",
+            "LISTS",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "1d",
+          "topics": [
+            "GENERATORS",
+            "LISTS",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "1e",
+          "topics": [
+            "ITERATORS",
+            "LISTS",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "2",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "HIGHER_ORDER_FUNCTIONS",
+            "LAMBDAS"
+          ]
+        },
+        {
+          "number": "3",
+          "topics": [
+            "LISTS",
+            "MUTABILITY",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "4",
+          "topics": [
+            "LINKED_LISTS",
+            "TREES",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "5a",
+          "topics": [
+            "LAMBDAS",
+            "LINKED_LISTS",
+            "OBJECTS",
+            "REPRESENTATION"
+          ]
+        },
+        {
+          "number": "5b",
+          "topics": [
+            "INHERITANCE",
+            "LINKED_LISTS",
+            "OBJECTS"
+          ]
+        },
+        {
+          "number": "5c",
+          "topics": [
+            "INHERITANCE",
+            "LINKED_LISTS",
+            "OBJECTS"
+          ]
+        },
+        {
+          "number": "6a",
+          "topics": [
+            "SCHEME",
+            "SCHEME_LISTS",
+            "TAIL_RECURSION"
+          ]
+        },
+        {
+          "number": "6b",
+          "topics": [
+            "SCHEME",
+            "SCHEME_LISTS",
+            "TAIL_RECURSION"
+          ]
+        },
+        {
+          "number": "6c",
+          "topics": [
+            "LAMBDAS",
+            "RECURSION",
+            "SCHEME",
+            "SCHEME_LISTS",
+            "TREES"
+          ]
+        },
+        {
+          "number": "7",
+          "topics": [
+            "LAMBDAS",
+            "PROGRAMS_AS_DATA",
+            "SCHEME",
+            "SCHEME_LISTS"
+          ]
+        },
+        {
+          "number": "8a",
+          "topics": [
+            "SQL"
+          ]
+        },
+        {
+          "number": "8b",
+          "topics": [
+            "SQL"
+          ]
+        },
+        {
+          "number": "8c",
+          "topics": [
+            "SQL"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "sp24-final",
+      "problems": [
+        {
+          "number": "1",
+          "topics": [
+            "LISTS",
+            "MUTABILITY",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "2a",
+          "topics": [
+            "LISTS",
+            "MUTABILITY"
+          ]
+        },
+        {
+          "number": "2b",
+          "topics": [
+            "ITERATORS",
+            "LAMBDAS",
+            "LISTS",
+            "RECURSION"
+          ]
+        },
+        {
+          "number": "3a",
+          "topics": [
+            "LISTS",
+            "OBJECTS",
+            "REPRESENTATION"
+          ]
+        },
+        {
+          "number": "3b",
+          "topics": [
+            "LISTS"
+          ]
+        },
+        {
+          "number": "3c",
+          "topics": [
+            "HIGHER_ORDER_FUNCTIONS",
+            "LISTS",
+            "MUTABILITY",
+            "OBJECTS",
+            "REPRESENTATION"
+          ]
+        },
+        {
+          "number": "3d",
+          "topics": [
+            "SQL"
+          ]
+        },
+        {
+          "number": "4a",
+          "topics": [
+            "LINKED_LISTS"
+          ]
+        },
+        {
+          "number": "4b",
+          "topics": [
+            "GENERATORS",
+            "LINKED_LISTS"
+          ]
+        },
+        {
+          "number": "5a",
+          "topics": [
+            "LISTS",
+            "TREES",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "5b",
+          "topics": [
+            "EFFICIENCY",
+            "MUTABLE_TREES",
+            "TREES",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "6",
+          "topics": [
+            "RECURSION",
+            "SCHEME",
+            "SCHEME_LISTS"
+          ]
+        },
+        {
+          "number": "7",
+          "topics": [
+            "REPRESENTATION",
+            "TREES"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "fa23-final",
+      "problems": [
+        {
+          "number": "1",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "LISTS",
+            "MUTABILITY"
+          ]
+        },
+        {
+          "number": "2",
+          "topics": [
+            "TREES",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "3",
+          "topics": [
+            "OBJECTS",
+            "REPRESENTATION"
+          ]
+        },
+        {
+          "number": "4a",
+          "topics": [
+            "CONTROL",
+            "LISTS",
+            "MUTABILITY"
+          ]
+        },
+        {
+          "number": "4b",
+          "topics": [
+            "LAMBDAS",
+            "LISTS"
+          ]
+        },
+        {
+          "number": "4c",
+          "topics": [
+            "LISTS",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "4d",
+          "topics": [
+            "GENERATORS",
+            "LISTS",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "4e",
+          "topics": [
+            "LINKED_LISTS"
+          ]
+        },
+        {
+          "number": "5a",
+          "topics": [
+            "SCHEME",
+            "SCHEME_LISTS"
+          ]
+        },
+        {
+          "number": "5b",
+          "topics": [
+            "EFFICIENCY"
+          ]
+        },
+        {
+          "number": "5c",
+          "topics": [
+            "SCHEME",
+            "SCHEME_LISTS"
+          ]
+        },
+        {
+          "number": "5d",
+          "topics": [
+            "SCHEME",
+            "SCHEME_LISTS"
+          ]
+        },
+        {
+          "number": "6",
+          "topics": [
+            "LAMBDAS",
+            "SCHEME",
+            "SCHEME_LISTS"
+          ]
+        },
+        {
+          "number": "7",
+          "topics": [
+            "RECURSION",
+            "SCHEME_LISTS"
+          ]
+        },
+        {
+          "number": "8",
+          "topics": [
+            "SQL"
+          ]
+        },
+        {
+          "number": "9a",
+          "topics": [
+            "SCHEME"
+          ]
+        },
+        {
+          "number": "9b",
+          "topics": [
+            "GENERATORS",
+            "LISTS",
+            "TREE_RECURSION"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "su23-final",
+      "problems": [
+        {
+          "number": "1b",
+          "topics": [
+            "SCHEME",
+            "SCHEME_LISTS",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "1c",
+          "topics": [
+            "REGEX",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "1d",
+          "topics": [
+            "SQL",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "2a",
+          "topics": [
+            "LINKED_LISTS",
+            "RECURSION"
+          ]
+        },
+        {
+          "number": "2b",
+          "topics": [
+            "LINKED_LISTS",
+            "RECURSION"
+          ]
+        },
+        {
+          "number": "2c",
+          "topics": [
+            "LINKED_LISTS",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "3a",
+          "topics": [
+            "OBJECTS",
+            "REGEX"
+          ]
+        },
+        {
+          "number": "3b",
+          "topics": [
+            "LISTS",
+            "OBJECTS"
+          ]
+        },
+        {
+          "number": "3c",
+          "topics": [
+            "INHERITANCE",
+            "LISTS",
+            "OBJECTS"
+          ]
+        },
+        {
+          "number": "3d",
+          "topics": [
+            "LISTS",
+            "OBJECTS"
+          ]
+        },
+        {
+          "number": "4",
+          "topics": [
+            "HIGHER_ORDER_FUNCTIONS",
+            "LISTS",
+            "MUTABLE_TREES",
+            "TREES",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "5a",
+          "topics": [
+            "SCHEME",
+            "SCHEME_DATA_ABSTRACTION"
+          ]
+        },
+        {
+          "number": "5b",
+          "topics": [
+            "SCHEME",
+            "SCHEME_DATA_ABSTRACTION",
+            "TAIL_RECURSION"
+          ]
+        },
+        {
+          "number": "6a",
+          "topics": [
+            "SCHEME",
+            "SCHEME_DATA_ABSTRACTION"
+          ]
+        },
+        {
+          "number": "6b",
+          "topics": [
+            "INTERPRETERS",
+            "SCHEME"
+          ]
+        },
+        {
+          "number": "7",
+          "topics": [
+            "GENERATORS",
+            "RECURSION"
+          ]
+        },
+        {
+          "number": "8a",
+          "topics": [
+            "SCHEME",
+            "SCHEME_LISTS",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "9",
+          "topics": [
+            "SQL"
+          ]
+        },
+        {
+          "number": "10",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "11.a.i",
+          "topics": [
+            "WWPD"
+          ]
+        },
+        {
+          "number": "11.a.ii",
+          "topics": [
+            "MUTABLE_TREES",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "11.a.iii",
+          "topics": [
+            "MUTABLE_TREES",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "11.a.iv",
+          "topics": [
+            "MUTABILITY",
+            "MUTABLE_TREES",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "11.a.v",
+          "topics": [
+            "MUTABILITY",
+            "MUTABLE_TREES",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "11.a.vi",
+          "topics": [
+            "DATA_ABSTRACTION",
+            "MUTABILITY",
+            "MUTABLE_TREES",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "11a",
+          "topics": [
+            "HIGHER_ORDER_FUNCTIONS",
+            "SCHEME",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "11b",
+          "topics": [
+            "SQL"
+          ]
+        },
+        {
+          "number": "12",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "87.b.i",
+          "topics": [
+            "HIGHER_ORDER_FUNCTIONS",
+            "RECURSION",
+            "SCHEME",
+            "SCHEME_LISTS",
+            "TAIL_RECURSION"
+          ]
+        },
+        {
+          "number": "87.b.ii",
+          "topics": [
+            "HIGHER_ORDER_FUNCTIONS",
+            "RECURSION",
+            "SCHEME",
+            "SCHEME_LISTS",
+            "TAIL_RECURSION"
+          ]
+        },
+        {
+          "number": "87.b.iii",
+          "topics": [
+            "HIGHER_ORDER_FUNCTIONS",
+            "RECURSION",
+            "SCHEME",
+            "SCHEME_LISTS",
+            "TAIL_RECURSION"
+          ]
+        },
+        {
+          "number": "87.b.iv",
+          "topics": [
+            "EFFICIENCY",
+            "HIGHER_ORDER_FUNCTIONS",
+            "RECURSION",
+            "SCHEME",
+            "SCHEME_LISTS",
+            "TAIL_RECURSION"
+          ]
+        },
+        {
+          "number": "87.b.v",
+          "topics": [
+            "EFFICIENCY",
+            "HIGHER_ORDER_FUNCTIONS",
+            "RECURSION",
+            "SCHEME",
+            "SCHEME_LISTS",
+            "TAIL_RECURSION"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "sp23-final",
+      "problems": [
+        {
+          "number": "1a",
+          "topics": [
+            "LINKED_LISTS",
+            "LISTS",
+            "REPRESENTATION",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "1b",
+          "topics": [
+            "LINKED_LISTS",
+            "LISTS",
+            "REPRESENTATION",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "1c",
+          "topics": [
+            "LISTS",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "1d",
+          "topics": [
+            "EFFICIENCY",
+            "LINKED_LISTS",
+            "LISTS",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "2",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "LAMBDAS",
+            "LISTS"
+          ]
+        },
+        {
+          "number": "3a",
+          "topics": [
+            "MUTABLE_TREES",
+            "TREES"
+          ]
+        },
+        {
+          "number": "3b",
+          "topics": [
+            "GENERATORS",
+            "MUTABLE_TREES",
+            "TREES"
+          ]
+        },
+        {
+          "number": "4",
+          "topics": [
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "5a",
+          "topics": [
+            "GENERATORS",
+            "LISTS"
+          ]
+        },
+        {
+          "number": "5b",
+          "topics": [
+            "SCHEME",
+            "SCHEME_LISTS"
+          ]
+        },
+        {
+          "number": "6a",
+          "topics": [
+            "OBJECTS"
+          ]
+        },
+        {
+          "number": "6b",
+          "topics": [
+            "OBJECTS",
+            "SEQUENCES"
+          ]
+        },
+        {
+          "number": "7",
+          "topics": [
+            "SQL"
+          ]
+        },
+        {
+          "number": "8",
+          "topics": [
+            "LISTS",
+            "SCHEME_LISTS"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "fa22-final",
+      "problems": [
+        {
+          "number": "1",
+          "topics": [
+            "HIGHER_ORDER_FUNCTIONS",
+            "LAMBDAS",
+            "LISTS",
+            "OBJECTS",
+            "REPRESENTATION",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "2",
+          "topics": [
+            "SCHEME"
+          ]
+        },
+        {
+          "number": "3",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "HIGHER_ORDER_FUNCTIONS",
+            "LAMBDAS",
+            "LISTS"
+          ]
+        },
+        {
+          "number": "4a",
+          "topics": [
+            "CONTROL",
+            "LISTS",
+            "SEQUENCES"
+          ]
+        },
+        {
+          "number": "4b",
+          "topics": [
+            "SCHEME",
+            "SCHEME_LISTS"
+          ]
+        },
+        {
+          "number": "4c",
+          "topics": [
+            "SQL"
+          ]
+        },
+        {
+          "number": "5",
+          "topics": [
+            "HIGHER_ORDER_FUNCTIONS",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "6",
+          "topics": [
+            "LISTS",
+            "RECURSION",
+            "TREES"
+          ]
+        },
+        {
+          "number": "7a",
+          "topics": [
+            "CONTROL",
+            "GENERATORS",
+            "ITERATORS",
+            "LISTS"
+          ]
+        },
+        {
+          "number": "7b",
+          "topics": [
+            "GENERATORS",
+            "HIGHER_ORDER_FUNCTIONS",
+            "ITERATORS",
+            "LAMBDAS"
+          ]
+        },
+        {
+          "number": "8",
+          "topics": [
+            "SCHEME",
+            "SCHEME_LISTS"
+          ]
+        },
+        {
+          "number": "9",
+          "topics": [
+            "SQL"
+          ]
+        },
+        {
+          "number": "10",
+          "topics": [
+            "CONTROL",
+            "HIGHER_ORDER_FUNCTIONS",
+            "TREES"
+          ]
+        },
+        {
+          "number": "11",
+          "topics": [
+            "MACROS",
+            "SCHEME",
+            "SCHEME_LISTS"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "su22-final",
+      "problems": [
+        {
+          "number": "1",
+          "topics": [
+            "GENERATORS",
+            "ITERATORS",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "2",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "HIGHER_ORDER_FUNCTIONS",
+            "LAMBDAS"
+          ]
+        },
+        {
+          "number": "3a",
+          "topics": [
+            "MUTABLE_TREES",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "3b",
+          "topics": [
+            "HIGHER_ORDER_FUNCTIONS",
+            "MUTABLE_TREES",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "4a",
+          "topics": [
+            "CONTROL",
+            "HIGHER_ORDER_FUNCTIONS",
+            "LINKED_LISTS",
+            "RECURSION"
+          ]
+        },
+        {
+          "number": "4b",
+          "topics": [
+            "CONTROL",
+            "HIGHER_ORDER_FUNCTIONS",
+            "LINKED_LISTS"
+          ]
+        },
+        {
+          "number": "4c",
+          "topics": [
+            "EFFICIENCY"
+          ]
+        },
+        {
+          "number": "5a",
+          "topics": [
+            "RECURSION",
+            "SCHEME",
+            "SCHEME_LISTS"
+          ]
+        },
+        {
+          "number": "5b",
+          "topics": [
+            "RECURSION",
+            "SCHEME",
+            "SCHEME_LISTS"
+          ]
+        },
+        {
+          "number": "5c",
+          "topics": [
+            "SCHEME",
+            "SCHEME_LISTS",
+            "TAIL_RECURSION"
+          ]
+        },
+        {
+          "number": "5d",
+          "topics": [
+            "RECURSION",
+            "SCHEME",
+            "SCHEME_LISTS"
+          ]
+        },
+        {
+          "number": "6a",
+          "topics": [
+            "DATA_ABSTRACTION",
+            "SCHEME",
+            "SCHEME_LISTS"
+          ]
+        },
+        {
+          "number": "6b",
+          "topics": [
+            "DATA_ABSTRACTION",
+            "SCHEME",
+            "SCHEME_LISTS"
+          ]
+        },
+        {
+          "number": "6c",
+          "topics": [
+            "DATA_ABSTRACTION",
+            "LAMBDAS",
+            "SCHEME",
+            "SCHEME_LISTS"
+          ]
+        },
+        {
+          "number": "7a",
+          "topics": [
+            "REGEX"
+          ]
+        },
+        {
+          "number": "7b",
+          "topics": [
+            "REGEX"
+          ]
+        },
+        {
+          "number": "8a",
+          "topics": [
+            "SQL"
+          ]
+        },
+        {
+          "number": "8b",
+          "topics": [
+            "SQL"
+          ]
+        },
+        {
+          "number": "8c",
+          "topics": [
+            "SQL"
+          ]
+        },
+        {
+          "number": "9",
+          "topics": [
+            "UNTAGGED"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "sp22-final",
+      "problems": [
+        {
+          "number": "1",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "LAMBDAS",
+            "LISTS",
+            "MUTABILITY"
+          ]
+        },
+        {
+          "number": "2a",
+          "topics": [
+            "ITERATORS",
+            "LAMBDAS"
+          ]
+        },
+        {
+          "number": "2b",
+          "topics": [
+            "ITERATORS",
+            "LAMBDAS",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "3",
+          "topics": [
+            "GENERATORS",
+            "LINKED_LISTS",
+            "LISTS"
+          ]
+        },
+        {
+          "number": "4",
+          "topics": [
+            "LAMBDAS",
+            "LISTS",
+            "SEQUENCES"
+          ]
+        },
+        {
+          "number": "5",
+          "topics": [
+            "HIGHER_ORDER_FUNCTIONS"
+          ]
+        },
+        {
+          "number": "6",
+          "topics": [
+            "EFFICIENCY"
+          ]
+        },
+        {
+          "number": "7",
+          "topics": [
+            "LINKED_LISTS",
+            "RECURSION"
+          ]
+        },
+        {
+          "number": "8",
+          "topics": [
+            "LISTS",
+            "TREES",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "9",
+          "topics": [
+            "TREES",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "10a",
+          "topics": [
+            "OBJECTS",
+            "REPRESENTATION"
+          ]
+        },
+        {
+          "number": "10b",
+          "topics": [
+            "LISTS",
+            "OBJECTS"
+          ]
+        },
+        {
+          "number": "10c",
+          "topics": [
+            "INHERITANCE",
+            "LISTS",
+            "OBJECTS",
+            "SEQUENCES"
+          ]
+        },
+        {
+          "number": "11",
+          "topics": [
+            "RECURSION",
+            "SCHEME",
+            "SCHEME_LISTS"
+          ]
+        },
+        {
+          "number": "12a",
+          "topics": [
+            "SCHEME",
+            "SCHEME_DATA_ABSTRACTION",
+            "SCHEME_LISTS"
+          ]
+        },
+        {
+          "number": "12b",
+          "topics": [
+            "SCHEME",
+            "SCHEME_DATA_ABSTRACTION"
+          ]
+        },
+        {
+          "number": "12c",
+          "topics": [
+            "SCHEME",
+            "SCHEME_DATA_ABSTRACTION",
+            "SCHEME_LISTS"
+          ]
+        },
+        {
+          "number": "13",
+          "topics": [
+            "PROGRAMS_AS_DATA",
+            "SCHEME",
+            "SCHEME_LISTS"
+          ]
+        },
+        {
+          "number": "14",
+          "topics": [
+            "REGEX"
+          ]
+        },
+        {
+          "number": "15",
+          "topics": [
+            "REGEX"
+          ]
+        },
+        {
+          "number": "16",
+          "topics": [
+            "BNF"
+          ]
+        },
+        {
+          "number": "17a",
+          "topics": [
+            "BNF"
+          ]
+        },
+        {
+          "number": "17b",
+          "topics": [
+            "BNF"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "fa21-final",
+      "problems": [
+        {
+          "number": "1",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "LINKED_LISTS",
+            "OBJECTS"
+          ]
+        },
+        {
+          "number": "2",
+          "topics": [
+            "GENERATORS",
+            "ITERATORS",
+            "LINKED_LISTS",
+            "RECURSION"
+          ]
+        },
+        {
+          "number": "3",
+          "topics": [
+            "TREES",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "4",
+          "topics": [
+            "SCHEME",
+            "SCHEME_LISTS"
+          ]
+        },
+        {
+          "number": "5",
+          "topics": [
+            "BNF",
+            "REGEX",
+            "SQL"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "su21-final",
+      "problems": [
+        {
+          "number": "1",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS"
+          ]
+        },
+        {
+          "number": "2a",
+          "topics": [
+            "HIGHER_ORDER_FUNCTIONS",
+            "MUTABLE_TREES"
+          ]
+        },
+        {
+          "number": "2b",
+          "topics": [
+            "LINKED_LISTS",
+            "RECURSION"
+          ]
+        },
+        {
+          "number": "2c",
+          "topics": [
+            "MUTABLE_TREES"
+          ]
+        },
+        {
+          "number": "3",
+          "topics": [
+            "OBJECTS"
+          ]
+        },
+        {
+          "number": "4",
+          "topics": [
+            "SQL"
+          ]
+        },
+        {
+          "number": "5",
+          "topics": [
+            "SCHEME",
+            "SCHEME_LISTS",
+            "TAIL_RECURSION"
+          ]
+        },
+        {
+          "number": "6",
+          "topics": [
+            "GENERATORS",
+            "ITERATORS",
+            "LINKED_LISTS"
+          ]
+        },
+        {
+          "number": "7",
+          "topics": [
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "8",
+          "topics": [
+            "UNTAGGED"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "sp21-final",
+      "problems": [
+        {
+          "number": "1",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "2",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "3",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "4",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "5",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "6",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "7",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "8",
+          "topics": [
+            "UNTAGGED"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "fa20-final",
+      "problems": [
+        {
+          "number": "1",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "LAMBDAS"
+          ]
+        },
+        {
+          "number": "2",
+          "topics": [
+            "LAMBDAS"
+          ]
+        },
+        {
+          "number": "3",
+          "topics": [
+            "LINKED_LISTS",
+            "LISTS"
+          ]
+        },
+        {
+          "number": "4",
+          "topics": [
+            "SQL",
+            "TREES"
+          ]
+        },
+        {
+          "number": "5",
+          "topics": [
+            "SCHEME"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "su20-final",
+      "problems": [
+        {
+          "number": "1",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "2",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "3",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "4",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "5",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "6",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "7",
+          "topics": [
+            "UNTAGGED"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "sp20-final",
+      "problems": [
+        {
+          "number": "1",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "2",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "3",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "4",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "5",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "6",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "7",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "8",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "9",
+          "topics": [
+            "UNTAGGED"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "fa19-final",
+      "problems": [
+        {
+          "number": "1",
+          "topics": [
+            "LAMBDAS",
+            "NONLOCAL",
+            "OBJECTS",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "2",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "LAMBDAS",
+            "LISTS",
+            "MUTABILITY"
+          ]
+        },
+        {
+          "number": "3",
+          "topics": [
+            "LAMBDAS",
+            "LISTS"
+          ]
+        },
+        {
+          "number": "4",
+          "topics": [
+            "GENERATORS",
+            "ITERATORS",
+            "TREES"
+          ]
+        },
+        {
+          "number": "5",
+          "topics": [
+            "MUTABILITY",
+            "OBJECTS"
+          ]
+        },
+        {
+          "number": "6a",
+          "topics": [
+            "CONTROL"
+          ]
+        },
+        {
+          "number": "6b",
+          "topics": [
+            "RECURSION"
+          ]
+        },
+        {
+          "number": "6c",
+          "topics": [
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "6d",
+          "topics": [
+            "EFFICIENCY"
+          ]
+        },
+        {
+          "number": "6e",
+          "topics": [
+            "LINKED_LISTS"
+          ]
+        },
+        {
+          "number": "7a",
+          "topics": [
+            "RECURSION",
+            "SCHEME"
+          ]
+        },
+        {
+          "number": "7b",
+          "topics": [
+            "SCHEME"
+          ]
+        },
+        {
+          "number": "7c",
+          "topics": [
+            "RECURSION",
+            "SCHEME"
+          ]
+        },
+        {
+          "number": "8",
+          "topics": [
+            "SCHEME",
+            "SCHEME_STREAMS"
+          ]
+        },
+        {
+          "number": "9",
+          "topics": [
+            "MACROS",
+            "SCHEME"
+          ]
+        },
+        {
+          "number": "10",
+          "topics": [
+            "SQL"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "su19-final",
+      "problems": [
+        {
+          "number": "1",
+          "topics": [
+            "MUTABILITY",
+            "OBJECTS",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "2",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "HIGHER_ORDER_FUNCTIONS",
+            "MUTABILITY",
+            "NONLOCAL"
+          ]
+        },
+        {
+          "number": "3a",
+          "topics": [
+            "HIGHER_ORDER_FUNCTIONS",
+            "RECURSION"
+          ]
+        },
+        {
+          "number": "3b",
+          "topics": [
+            "LAMBDAS",
+            "NONLOCAL"
+          ]
+        },
+        {
+          "number": "3c",
+          "topics": [
+            "LAMBDAS",
+            "NONLOCAL"
+          ]
+        },
+        {
+          "number": "4a",
+          "topics": [
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "4b",
+          "topics": [
+            "MUTABLE_TREES",
+            "TREES",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "4c",
+          "topics": [
+            "LAMBDAS",
+            "TREES",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "5",
+          "topics": [
+            "LINKED_LISTS",
+            "MUTABILITY"
+          ]
+        },
+        {
+          "number": "6a",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "6b",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "6c",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "7a",
+          "topics": [
+            "SCHEME_STREAMS"
+          ]
+        },
+        {
+          "number": "7b",
+          "topics": [
+            "TAIL_RECURSION"
+          ]
+        },
+        {
+          "number": "7c",
+          "topics": [
+            "MACROS"
+          ]
+        },
+        {
+          "number": "8",
+          "topics": [
+            "UNTAGGED"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "sp19-final",
+      "problems": [
+        {
+          "number": "1",
+          "topics": [
+            "GENERATORS",
+            "ITERATORS"
+          ]
+        },
+        {
+          "number": "2",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "MUTABILITY"
+          ]
+        },
+        {
+          "number": "3a",
+          "topics": [
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "3b",
+          "topics": [
+            "GROWTH"
+          ]
+        },
+        {
+          "number": "3c",
+          "topics": [
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "4a",
+          "topics": [
+            "SCHEME_STREAMS"
+          ]
+        },
+        {
+          "number": "4b",
+          "topics": [
+            "SCHEME_STREAMS"
+          ]
+        },
+        {
+          "number": "4c",
+          "topics": [
+            "SCHEME_STREAMS"
+          ]
+        },
+        {
+          "number": "5",
+          "topics": [
+            "INTERPRETERS"
+          ]
+        },
+        {
+          "number": "6",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "7a",
+          "topics": [
+            "TAIL_RECURSION"
+          ]
+        },
+        {
+          "number": "7b",
+          "topics": [
+            "GROWTH"
+          ]
+        },
+        {
+          "number": "7c",
+          "topics": [
+            "GROWTH"
+          ]
+        },
+        {
+          "number": "8",
+          "topics": [
+            "MACROS"
+          ]
+        },
+        {
+          "number": "9a",
+          "topics": [
+            "SQL"
+          ]
+        },
+        {
+          "number": "9b",
+          "topics": [
+            "SQL"
+          ]
+        },
+        {
+          "number": "10",
+          "topics": [
+            "INTERPRETERS"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "fa18-final",
+      "problems": [
+        {
+          "number": "1",
+          "topics": [
+            "HIGHER_ORDER_FUNCTIONS",
+            "OBJECTS",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "2",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "MUTABILITY"
+          ]
+        },
+        {
+          "number": "3a",
+          "topics": [
+            "LISTS"
+          ]
+        },
+        {
+          "number": "3b",
+          "topics": [
+            "GENERATORS",
+            "GROWTH",
+            "ITERATORS"
+          ]
+        },
+        {
+          "number": "3c",
+          "topics": [
+            "RECURSION"
+          ]
+        },
+        {
+          "number": "3d",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "4a",
+          "topics": [
+            "TREES",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "4b",
+          "topics": [
+            "NONLOCAL",
+            "TREES"
+          ]
+        },
+        {
+          "number": "5",
+          "topics": [
+            "SCHEME",
+            "SCHEME_LISTS"
+          ]
+        },
+        {
+          "number": "6a",
+          "topics": [
+            "GENERATORS",
+            "ITERATORS",
+            "LINKED_LISTS"
+          ]
+        },
+        {
+          "number": "6b",
+          "topics": [
+            "SCHEME",
+            "SCHEME_STREAMS"
+          ]
+        },
+        {
+          "number": "6c",
+          "topics": [
+            "MACROS"
+          ]
+        },
+        {
+          "number": "7a",
+          "topics": [
+            "SQL"
+          ]
+        },
+        {
+          "number": "7b",
+          "topics": [
+            "SQL"
+          ]
+        },
+        {
+          "number": "7c",
+          "topics": [
+            "SQL"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "su18-final",
+      "problems": [
+        {
+          "number": "1",
+          "topics": [
+            "OBJECTS",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "2",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "HIGHER_ORDER_FUNCTIONS",
+            "NONLOCAL"
+          ]
+        },
+        {
+          "number": "3a",
+          "topics": [
+            "SCHEME"
+          ]
+        },
+        {
+          "number": "3b",
+          "topics": [
+            "SCHEME_LISTS"
+          ]
+        },
+        {
+          "number": "4",
+          "topics": [
+            "TREES"
+          ]
+        },
+        {
+          "number": "5a",
+          "topics": [
+            "OBJECTS"
+          ]
+        },
+        {
+          "number": "5b",
+          "topics": [
+            "HIGHER_ORDER_FUNCTIONS",
+            "LISTS",
+            "MUTABILITY",
+            "RECURSION"
+          ]
+        },
+        {
+          "number": "5c",
+          "topics": [
+            "DATA_ABSTRACTION"
+          ]
+        },
+        {
+          "number": "6",
+          "topics": [
+            "HIGHER_ORDER_FUNCTIONS",
+            "RECURSION",
+            "TREES"
+          ]
+        },
+        {
+          "number": "7a",
+          "topics": [
+            "GENERATORS",
+            "ITERATORS"
+          ]
+        },
+        {
+          "number": "7b",
+          "topics": [
+            "GENERATORS",
+            "ITERATORS"
+          ]
+        },
+        {
+          "number": "7c",
+          "topics": [
+            "SCHEME_STREAMS"
+          ]
+        },
+        {
+          "number": "8a",
+          "topics": [
+            "SCHEME"
+          ]
+        },
+        {
+          "number": "8b",
+          "topics": [
+            "SCHEME"
+          ]
+        },
+        {
+          "number": "8c",
+          "topics": [
+            "MACROS"
+          ]
+        },
+        {
+          "number": "9a",
+          "topics": [
+            "SQL"
+          ]
+        },
+        {
+          "number": "9b",
+          "topics": [
+            "SQL"
+          ]
+        },
+        {
+          "number": "9c",
+          "topics": [
+            "SQL"
+          ]
+        },
+        {
+          "number": "10a,b,b",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "11",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "12",
+          "topics": [
+            "UNTAGGED"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "sp18-final",
+      "problems": [
+        {
+          "number": "1",
+          "topics": [
+            "GENERATORS",
+            "ITERATORS",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "2",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "HIGHER_ORDER_FUNCTIONS",
+            "LISTS",
+            "NONLOCAL"
+          ]
+        },
+        {
+          "number": "3",
+          "topics": [
+            "TREES"
+          ]
+        },
+        {
+          "number": "4a",
+          "topics": [
+            "GENERATORS",
+            "ITERATORS"
+          ]
+        },
+        {
+          "number": "4b,c",
+          "topics": [
+            "GROWTH"
+          ]
+        },
+        {
+          "number": "5a",
+          "topics": [
+            "HIGHER_ORDER_FUNCTIONS",
+            "LAMBDAS",
+            "LISTS",
+            "RECURSION"
+          ]
+        },
+        {
+          "number": "5b",
+          "topics": [
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "6a",
+          "topics": [
+            "TAIL_RECURSION"
+          ]
+        },
+        {
+          "number": "6b",
+          "topics": [
+            "SCHEME_STREAMS"
+          ]
+        },
+        {
+          "number": "6c",
+          "topics": [
+            "MACROS"
+          ]
+        },
+        {
+          "number": "6d",
+          "topics": [
+            "SCHEME"
+          ]
+        },
+        {
+          "number": "7",
+          "topics": [
+            "SQL"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "fa17-final",
+      "problems": [
+        {
+          "number": "1",
+          "topics": [
+            "GENERATORS",
+            "ITERATORS",
+            "LAMBDAS",
+            "LISTS",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "2",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "LISTS",
+            "NONLOCAL"
+          ]
+        },
+        {
+          "number": "3",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "LISTS"
+          ]
+        },
+        {
+          "number": "4a,b,c",
+          "topics": [
+            "LINKED_LISTS"
+          ]
+        },
+        {
+          "number": "4d",
+          "topics": [
+            "GROWTH"
+          ]
+        },
+        {
+          "number": "5a,b",
+          "topics": [
+            "GENERATORS",
+            "ITERATORS",
+            "TREES"
+          ]
+        },
+        {
+          "number": "6",
+          "topics": [
+            "SCHEME"
+          ]
+        },
+        {
+          "number": "7a",
+          "topics": [
+            "SQL"
+          ]
+        },
+        {
+          "number": "7b",
+          "topics": [
+            "UNTAGGED"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "su17-final",
+      "problems": [
+        {
+          "number": "1",
+          "topics": [
+            "GENERATORS",
+            "ITERATORS",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "2",
+          "topics": [
+            "LINKED_LISTS"
+          ]
+        },
+        {
+          "number": "3",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "HIGHER_ORDER_FUNCTIONS",
+            "NONLOCAL"
+          ]
+        },
+        {
+          "number": "4a",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "4b",
+          "topics": [
+            "GENERATORS",
+            "ITERATORS"
+          ]
+        },
+        {
+          "number": "5",
+          "topics": [
+            "TREES"
+          ]
+        },
+        {
+          "number": "7",
+          "topics": [
+            "LISTS",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "8a",
+          "topics": [
+            "LINKED_LISTS"
+          ]
+        },
+        {
+          "number": "8b",
+          "topics": [
+            "TAIL_RECURSION"
+          ]
+        },
+        {
+          "number": "9",
+          "topics": [
+            "INTERPRETERS"
+          ]
+        },
+        {
+          "number": "10a",
+          "topics": [
+            "SQL"
+          ]
+        },
+        {
+          "number": "10b",
+          "topics": [
+            "SQL"
+          ]
+        },
+        {
+          "number": "10c",
+          "topics": [
+            "SQL"
+          ]
+        },
+        {
+          "number": "10d",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "10e,f",
+          "topics": [
+            "GENERATORS",
+            "ITERATORS"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "sp17-final",
+      "problems": [
+        {
+          "number": "1",
+          "topics": [
+            "GENERATORS",
+            "ITERATORS",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "2a",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "LISTS"
+          ]
+        },
+        {
+          "number": "2b",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "LINKED_LISTS"
+          ]
+        },
+        {
+          "number": "3a",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "HIGHER_ORDER_FUNCTIONS",
+            "NONLOCAL"
+          ]
+        },
+        {
+          "number": "3b",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "LAMBDAS",
+            "RECURSION"
+          ]
+        },
+        {
+          "number": "4",
+          "topics": [
+            "TREES"
+          ]
+        },
+        {
+          "number": "6",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "7",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "8",
+          "topics": [
+            "TAIL_RECURSION"
+          ]
+        },
+        {
+          "number": "9",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "10",
+          "topics": [
+            "TREES"
+          ]
+        },
+        {
+          "number": "11",
+          "topics": [
+            "GROWTH"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "fa16-final",
+      "problems": [
+        {
+          "number": "1",
+          "topics": [
+            "GENERATORS",
+            "ITERATORS",
+            "LAMBDAS",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "2",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "HIGHER_ORDER_FUNCTIONS",
+            "LISTS",
+            "NONLOCAL"
+          ]
+        },
+        {
+          "number": "3",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "LISTS"
+          ]
+        },
+        {
+          "number": "4a",
+          "topics": [
+            "LISTS",
+            "TREES"
+          ]
+        },
+        {
+          "number": "4b",
+          "topics": [
+            "GENERATORS",
+            "ITERATORS",
+            "LISTS"
+          ]
+        },
+        {
+          "number": "4c",
+          "topics": [
+            "GROWTH"
+          ]
+        },
+        {
+          "number": "4d",
+          "topics": [
+            "OBJECTS"
+          ]
+        },
+        {
+          "number": "5a",
+          "topics": [
+            "LAMBDAS",
+            "NONLOCAL"
+          ]
+        },
+        {
+          "number": "5b",
+          "topics": [
+            "SCHEME_STREAMS"
+          ]
+        },
+        {
+          "number": "6",
+          "topics": [
+            "SCHEME"
+          ]
+        },
+        {
+          "number": "7",
+          "topics": [
+            "UNTAGGED"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "su16-final",
+      "problems": [
+        {
+          "number": "1",
+          "topics": [
+            "OBJECTS",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "2a",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "GENERATORS",
+            "ITERATORS",
+            "NONLOCAL"
+          ]
+        },
+        {
+          "number": "2b",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "LISTS"
+          ]
+        },
+        {
+          "number": "3a",
+          "topics": [
+            "LISTS"
+          ]
+        },
+        {
+          "number": "3b",
+          "topics": [
+            "LAMBDAS",
+            "RECURSION"
+          ]
+        },
+        {
+          "number": "4",
+          "topics": [
+            "LINKED_LISTS"
+          ]
+        },
+        {
+          "number": "5",
+          "topics": [
+            "TREES"
+          ]
+        },
+        {
+          "number": "6a,b",
+          "topics": [
+            "SCHEME"
+          ]
+        },
+        {
+          "number": "6c",
+          "topics": [
+            "INTERPRETERS"
+          ]
+        },
+        {
+          "number": "7",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "8",
+          "topics": [
+            "GENERATORS",
+            "ITERATORS"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "sp16-final",
+      "problems": [
+        {
+          "number": "1",
+          "topics": [
+            "HIGHER_ORDER_FUNCTIONS",
+            "LISTS",
+            "NONLOCAL",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "2a,b",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "LISTS"
+          ]
+        },
+        {
+          "number": "2c",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "LINKED_LISTS"
+          ]
+        },
+        {
+          "number": "3",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "HIGHER_ORDER_FUNCTIONS",
+            "LAMBDAS"
+          ]
+        },
+        {
+          "number": "4a",
+          "topics": [
+            "GROWTH"
+          ]
+        },
+        {
+          "number": "4b,d",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "4c",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "5a",
+          "topics": [
+            "LISTS",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "5b,d",
+          "topics": [
+            "GROWTH"
+          ]
+        },
+        {
+          "number": "5c",
+          "topics": [
+            "LISTS"
+          ]
+        },
+        {
+          "number": "6",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "7",
+          "topics": [
+            "TAIL_RECURSION"
+          ]
+        },
+        {
+          "number": "9",
+          "topics": [
+            "TREES"
+          ]
+        },
+        {
+          "number": "10a",
+          "topics": [
+            "LINKED_LISTS",
+            "NONLOCAL",
+            "TREES"
+          ]
+        },
+        {
+          "number": "10b",
+          "topics": [
+            "LINKED_LISTS",
+            "LISTS"
+          ]
+        },
+        {
+          "number": "11",
+          "topics": [
+            "UNTAGGED"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "fa15-final",
+      "problems": [
+        {
+          "number": "1",
+          "topics": [
+            "OBJECTS",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "2",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "LISTS",
+            "NONLOCAL"
+          ]
+        },
+        {
+          "number": "3a,c",
+          "topics": [
+            "TREES"
+          ]
+        },
+        {
+          "number": "3b",
+          "topics": [
+            "GROWTH"
+          ]
+        },
+        {
+          "number": "3d",
+          "topics": [
+            "LAMBDAS",
+            "TREES"
+          ]
+        },
+        {
+          "number": "4",
+          "topics": [
+            "LISTS",
+            "OBJECTS"
+          ]
+        },
+        {
+          "number": "5a",
+          "topics": [
+            "LISTS"
+          ]
+        },
+        {
+          "number": "5b",
+          "topics": [
+            "LINKED_LISTS"
+          ]
+        },
+        {
+          "number": "5c",
+          "topics": [
+            "HIGHER_ORDER_FUNCTIONS",
+            "LAMBDAS",
+            "LISTS"
+          ]
+        },
+        {
+          "number": "5d",
+          "topics": [
+            "LISTS"
+          ]
+        },
+        {
+          "number": "6a,b",
+          "topics": [
+            "SCHEME"
+          ]
+        },
+        {
+          "number": "6c",
+          "topics": [
+            "INTERPRETERS"
+          ]
+        },
+        {
+          "number": "7a",
+          "topics": [
+            "SCHEME_STREAMS"
+          ]
+        },
+        {
+          "number": "7b",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "7c",
+          "topics": [
+            "UNTAGGED"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "su15-final",
+      "problems": [
+        {
+          "number": "1",
+          "topics": [
+            "SCHEME"
+          ]
+        },
+        {
+          "number": "2a",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "LAMBDAS",
+            "LISTS"
+          ]
+        },
+        {
+          "number": "2b",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "LISTS",
+            "NONLOCAL"
+          ]
+        },
+        {
+          "number": "3",
+          "topics": [
+            "CONTROL"
+          ]
+        },
+        {
+          "number": "4",
+          "topics": [
+            "TREES"
+          ]
+        },
+        {
+          "number": "5",
+          "topics": [
+            "OBJECTS"
+          ]
+        },
+        {
+          "number": "6a",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "6b",
+          "topics": [
+            "SCHEME"
+          ]
+        },
+        {
+          "number": "6c",
+          "topics": [
+            "SCHEME_STREAMS"
+          ]
+        },
+        {
+          "number": "7a",
+          "topics": [
+            "TAIL_RECURSION"
+          ]
+        },
+        {
+          "number": "7b",
+          "topics": [
+            "SQL"
+          ]
+        },
+        {
+          "number": "8a",
+          "topics": [
+            "LISTS",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "8b",
+          "topics": [
+            "UNTAGGED"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "sp15-final",
+      "problems": [
+        {
+          "number": "1",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "2",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "LISTS",
+            "NONLOCAL"
+          ]
+        },
+        {
+          "number": "3a,b",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "3c,d",
+          "topics": [
+            "GROWTH"
+          ]
+        },
+        {
+          "number": "4a,b",
+          "topics": [
+            "GENERATORS",
+            "ITERATORS"
+          ]
+        },
+        {
+          "number": "4c",
+          "topics": [
+            "CONTROL",
+            "LISTS"
+          ]
+        },
+        {
+          "number": "4d",
+          "topics": [
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "5a",
+          "topics": [
+            "LISTS",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "5b",
+          "topics": [
+            "SQL"
+          ]
+        },
+        {
+          "number": "5c",
+          "topics": [
+            "LINKED_LISTS",
+            "TREE_RECURSION"
+          ]
+        },
+        {
+          "number": "6",
+          "topics": [
+            "SCHEME"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "fa14-final",
+      "problems": [
+        {
+          "number": "1",
+          "topics": [
+            "LINKED_LISTS",
+            "WWPD"
+          ]
+        },
+        {
+          "number": "2a",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "NONLOCAL"
+          ]
+        },
+        {
+          "number": "2b,c",
+          "topics": [
+            "ENVIRONMENT_DIAGRAMS",
+            "LISTS"
+          ]
+        },
+        {
+          "number": "3",
+          "topics": [
+            "TREES"
+          ]
+        },
+        {
+          "number": "4a",
+          "topics": [
+            "GENERATORS",
+            "ITERATORS"
+          ]
+        },
+        {
+          "number": "4b",
+          "topics": [
+            "UNTAGGED"
+          ]
+        },
+        {
+          "number": "4c,d",
+          "topics": [
+            "SCHEME"
+          ]
+        },
+        {
+          "number": "5a",
+          "topics": [
+            "LINKED_LISTS"
+          ]
+        },
+        {
+          "number": "5b",
+          "topics": [
+            "LINKED_LISTS"
+          ]
+        },
+        {
+          "number": "5c",
+          "topics": [
+            "GROWTH"
+          ]
+        },
+        {
+          "number": "5d",
+          "topics": [
+            "LINKED_LISTS"
+          ]
+        },
+        {
+          "number": "5e",
+          "topics": [
+            "LINKED_LISTS"
+          ]
+        },
+        {
+          "number": "6a",
+          "topics": [
+            "SQL"
+          ]
+        },
+        {
+          "number": "6b",
+          "topics": [
+            "UNTAGGED"
+          ]
+        }
+      ]
+    }
+  ]
+}
